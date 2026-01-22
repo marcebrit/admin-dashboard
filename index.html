@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Admin Dashboard</title>
+</head>
+
+<body>
+
+    <div class="layout">
+
+
+        <nav class="sidebar-container">
+            <div class="sidebar-title-and-image">
+                <svg class="dashboard-logo" viewBox="0 0 28 28">
+                    <rect x="0" y="0" width="10" height="10" rx="2" />
+                    <rect x="18" y="0" width="10" height="10" rx="2" />
+                    <rect x="0" y="18" width="10" height="10" rx="2" />
+                    <rect x="18" y="18" width="10" height="10" rx="2" />
+                </svg>
+                <h1 class="navbar-title">Dashboard</h1>
+            </div>
+
+            <ul class="side-admin">
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Messages</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>History</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Tasks</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Community</span>
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="side-settings">
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Community</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Community</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="Home">
+                        <svg class="icon" viewBox="0 0 512 512">
+                            <path
+                                d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                        </svg>
+                        <span>Community</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <header class="header-container">
+            <div class="header-top">
+                <div class="search-container">
+                    <svg class="icon" viewBox="0 0 512 512">
+                        <path
+                            d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                    </svg>
+                    <input class="search-bar">
+                </div>
+                <div class="user-icon-and-name">
+                    <svg class="header-icon" viewBox="0 0 512 512">
+                        <path
+                            d="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z" />
+                    </svg>
+                    <img class="profile-picture-header" src="assets/cat.jpg">
+                    <p class="user-name">Morgan Oakley</p>
+                </div>
+
+            </div>
+            <div class="header-bottom">
+
+                <div class="greeting-container">
+                    <img class="greeting-picture" src="assets/cat.jpg">
+                    <div class="greetin-text">
+                        <p class="hi-there">hi there</p>
+                        <p class="user-name-greeting">Cat Admin</p>
+                    </div>
+
+                </div>
+
+                <ul class="buttons-row">
+                    <li><button>New</button></li>
+                    <li><button>Upload</button></li>
+                    <li><button>Share</button></li>
+                </ul>
+            </div>
+        </header>
+
+
+        <div class="card-container">
+
+            <div class="cards-left">
+                <h1 class="your-projects">
+                    Your Projects
+                </h1>
+                <div class="dashboard">
+                    <div class="card">
+                        <h1 class="card-header">
+                            Super Cool Project
+                        </h1>
+                        <p class="card-para">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                            voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+                        <div class="card-icons">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h1 class="card-header">
+                            Super Cool Project
+                        </h1>
+                        <p class="card-para">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                            voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+                        <div class="card-icons">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h1 class="card-header">
+                            Super Cool Project
+                        </h1>
+                        <p class="card-para">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                            voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+                        <div class="card-icons">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h1 class="card-header">
+                            Super Cool Project
+                        </h1>
+                        <p class="card-para">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                            voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+                        <div class="card-icons">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h1 class="card-header">
+                            Super Cool Project
+                        </h1>
+                        <p class="card-para">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                            voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+                        <div class="card-icons">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h1 class="card-header">
+                            Super Cool Project
+                        </h1>
+                        <p class="card-para">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                            voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+                        <div class="card-icons">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <title>gamepad-round-outline</title>
+                                <path
+                                    d="M4,8H8V4A2,2 0 0,1 10,2H14A2,2 0 0,1 16,4V8H20A2,2 0 0,1 22,10V14A2,2 0 0,1 20,16H16V20A2,2 0 0,1 14,22H10A2,2 0 0,1 8,20V16H4A2,2 0 0,1 2,14V10A2,2 0 0,1 4,8M4,10V14H10V20H14V14H20V10H14V4H10V10H4Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="side-cards">
+                <h1 class="announcements-header">Announcements</h1>
+                <div class="announcements-card">
+                    <span class="announcement">
+                        <h1 class="announcement-title">
+                            Site Maintenance
+                        </h1>
+                        <p class="announcement-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                            quis
+                            nostrud exercitation
+                        </p>
+                    </span>
+                    <span class="announcement">
+                        <h1 class="announcement-title">
+                            Site Maintenance
+                        </h1>
+                        <p class="announcement-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                            quis
+                            nostrud exercitation
+                        </p>
+                    </span>
+                    <span class="announcement">
+                        <h1 class="announcement-title">
+                            Site Maintenance
+                        </h1>
+                        <p class="announcement-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                            quis
+                            nostrud exercitation
+                        </p>
+                    </span>
+                </div>
+                <h1 class="announcements-header">Trending</h1>
+
+                <div class="trending-card">
+                    <div class="trending-user">
+                        <img class="trending-pfp" src="assets/cat.jpg">
+                        <span class="trending-username-and-subtitle">
+                            <h1 class="trending-username">@tegan</h1>
+                            <p class="trending-subtitle">World peace builder</p>
+                    </div>
+                    <div class="trending-user">
+                        <img class="trending-pfp" src="assets/cat.jpg">
+                        <span class="trending-username-and-subtitle">
+                            <h1 class="trending-username">@tegan</h1>
+                            <p class="trending-subtitle">World peace builder</p>
+                    </div>
+                    <div class="trending-user">
+                        <img class="trending-pfp" src="assets/cat.jpg">
+                        <span class="trending-username-and-subtitle">
+                            <h1 class="trending-username">@tegan</h1>
+                            <p class="trending-subtitle">World peace builder</p>
+                    </div>
+                    <div class="trending-user">
+                        <img class="trending-pfp" src="assets/cat.jpg">
+                        <span class="trending-username-and-subtitle">
+                            <h1 class="trending-username">@tegan</h1>
+                            <p class="trending-subtitle">World peace builder</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+</body>
+
+</html>
