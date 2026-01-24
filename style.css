@@ -19,9 +19,21 @@
     }
 }
 
+@font-face {
+    font-family: roboto;
+    src: url(assets/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+}
+
 body {
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
+    font-family: roboto;
 }
 
 img,
@@ -77,6 +89,16 @@ a {
     text-decoration: none;
 }
 
+button {
+    border: none;
+    border-radius: 20px;
+    width: 10vh;
+    height: 4vh;
+    background-color: #1992d4;
+    color: white;
+    font-size: 17px;
+}
+
 .navbar-title {
     color: white;
 }
@@ -86,28 +108,53 @@ a {
     width: 20px;
     height: 20px;
     fill: white;
+    stroke-width: 1px;
+    stroke: black;
     flex-shrink: 0;
+    margin-top: 5vh;
 }
+
+.cicon {
+    align-self: center;
+    width: 20px;
+    height: 20px;
+    fill: white;
+    flex-shrink: 0;
+    margin-right: 16px;
+}
+
+.search-icon {
+    width: 3vh;
+    height: auto;
+    fill: rgb(0, 0, 0);
+
+    flex-shrink: 0;
+    margin-right: 16px;
+}
+
 
 .sidebar-container {
     grid-row: 1/3;
+    background-size: cover;
     background-color: #1992d4;
     display: flex;
     flex-direction: column;
-    max-height: 100%;
     gap: 5%;
 }
 
 .sidebar-link {
-    color: white;
     display: flex;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
 }
 
 .layout {
-    height: 100%;
+    size: cover;
     display: grid;
     grid-template-columns: 300px 1fr;
     grid-template-rows: auto 1fr;
+    height: 100vh;
 }
 
 .header-container {
@@ -123,20 +170,33 @@ a {
 }
 
 .header-icon {
-    fill: white;
-    stroke: black;
-    stroke-width: 5;
-    height: 35px;
-    width: 35px;
+    fill: rgb(0, 0, 0);
+    height: 25px;
+    width: auto;
 }
 
 .user-icon-and-name {
     display: flex;
-    gap: 10px;
+    align-items: center;
+    margin-top: 2vh;
+    margin-right: 12vh;
+    gap: 25px;
 }
 
 .search-container {
     display: flex;
+    align-items: center;
+    margin-top: 2vh;
+    margin-left: 6vh;
+
+}
+
+.search-bar {
+    width: 40vh;
+    height: 3vh;
+    background-color: lightgray;
+    border-radius: 25px;
+    border: none;
 }
 
 .header-bottom {
@@ -148,13 +208,23 @@ a {
 
 .buttons-row {
     display: flex;
-    gap: 10px;
+    gap: 20px;
     align-items: center;
+    margin-right: 12vh;
 }
 
 .sidebar-title-and-image {
-    display: grid;
-    grid-template-columns: 1fr 4fr;
+    display: flex;
+    margin-left: 4vh;
+    margin-top: 3vh;
+    gap: 1vh;
+}
+
+.side-admin,
+.side-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .dashboard-icon {
@@ -164,25 +234,39 @@ a {
 
 .dashboard {
     display: grid;
-    grid-template-columns: 3fr 1fr;
-    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 12px;
+    gap: 4vh;
     background-color: lightgray;
+    max-height: 100%;
+    overflow: hidden;
 }
 
+.dashboard-logo {
+    width: 3vh;
+    height: auto;
+}
 
 
 .card-container {
     flex: 1;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 40vh 40vh 40vh;
     gap: 1rem;
     background-color: lightgrey;
+    height: 100%;
+    overflow: hidden;
+}
+
+.cards-left {
+    grid-column-start: 1;
+    grid-column-end: 4;
+    margin-left: 5vh;
+    max-height: 100%;
 }
 
 .card {
     background-color: aqua;
-    min-height: 150px;
-    width: 300px;
     border-left: 4px solid yellow;
     border-radius: 10px;
     background-color: white;
@@ -198,35 +282,51 @@ a {
 .profile-picture-header {
     width: 40px;
     height: 40px;
+    border-radius: 20px;
 }
 
 .greeting-picture {
-    width: 100px;
-    height: 100px;
+    width: 7vh;
+    height: 7vh;
     border-radius: 50px;
+    margin: 12px;
+
 }
 
 .greeting-container {
     display: flex;
     align-items: center;
+    margin-left: 4vh;
 }
 
+.hi-there {
+    font-size: 16px;
+    font-weight: bold;
+
+}
+
+.user-name-greeting {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
 .card-header {
-    font-size: 15px;
+    font-size: 18px;
 }
 
 .card-para {
-    font-size: 10px;
+    font-size: 13px;
 }
 
-.greeting-container {
-    gap: 50px;
-}
+
 
 .side-cards {
     grid-column: 4 / 4;
     display: flex;
     flex-direction: column;
+    margin-right: 5vh;
+    margin-left: 4vh;
     width: 100%;
     gap: 15px;
 }
@@ -237,20 +337,30 @@ a {
     background-color: white;
     gap: 10px;
     padding: 20px;
+    width: 30vh;
+    height: 34vh;
+    border-radius: 8px;
 }
 
 .trending-card {
     background-color: white;
     padding: 20px;
+    width: 30vh;
+    height: 32vh;
+    border-radius: 8px;
 }
 
 .announcement-title {
-    font-size: 10px;
+    font-size: 18px;
 }
 
 .announcement-text {
     font-size: 10px;
 
+}
+
+.announcements-header {
+    font-size: 24px;
 }
 
 .trending-user {
@@ -265,10 +375,15 @@ a {
 }
 
 .trending-username {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: lighter;
 }
 
 .trending-subtitle {
     font-size: 16px;
+}
+
+.your-projects {
+    font-size: 24px;
+    gap: 15px;
 }
